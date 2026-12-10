@@ -12,7 +12,7 @@ options = vision.HandLandmarkerOptions(
 
 detector = vision.HandLandmarker.create_from_options(options)
 
-cap = cv2.VideoCapture(1``)
+cap = cv2.VideoCapture(1)
 while True: 
     ok, frame = cap.read()
     if not ok: 
